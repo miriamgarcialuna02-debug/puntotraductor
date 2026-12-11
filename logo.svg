@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Logo Puntotraductor">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6CC1F5"/>
+      <stop offset="100%" stop-color="#1667B3"/>
+    </linearGradient>
+    <linearGradient id="punto" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#A9DEFF"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="15" fill="url(#fondo)"/>
+  <path d="M23 49V16" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round"/>
+  <path d="M23 16h11a10 10 0 0 1 0 20H23" fill="none" stroke="#FFFFFF" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="30" cy="26" r="4.8" fill="url(#punto)"/>
+  <circle cx="30" cy="26" r="1.8" fill="#1667B3"/>
+  <circle cx="47" cy="47" r="3.2" fill="url(#punto)" opacity="0.95"/>
+</svg>
